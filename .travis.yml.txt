@@ -1,0 +1,4 @@
+language: minimal
+
+script:
+  - curl https://open.bigmodel.cn/api/paas/v4/chat/completions -H "Content-Type: application/json" -H "Authorization: Bearer 8259ae38b5724c64be74c83d0f4691d7.Yuxhg8amK3cZb0KE" -d "{\"model\":\"glm-4-flash\",\"messages\":[{\"role\":\"user\",\"content\":\"你好\"}]}"
